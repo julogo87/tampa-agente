@@ -20,14 +20,9 @@ build/
 # Knowledge (archivos privados del negocio)
 knowledge/*
 !knowledge/.gitkeep
-
-# Archivos generados por Claude Code durante onboarding
-agent/
-config/
-tests/
-requirements.txt
-Dockerfile
-docker-compose.yml
+!knowledge/processed/
+knowledge/processed/*
+!knowledge/processed/*.txt
 
 # Session state
 config/session.yaml
